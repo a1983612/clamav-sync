@@ -1,4 +1,4 @@
-name: ClamAV Daily Sync to Google Drive
+name: ClamAV Daily Sync to Google Drive 
 
 on:
   schedule:
